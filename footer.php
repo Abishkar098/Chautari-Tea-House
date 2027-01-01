@@ -1,0 +1,4 @@
+<footer><div class="w cols"><div><strong><?php bloginfo('name'); ?></strong><p>Waste removal, clearance and cleaning in Rutland. Serving Oakham, Uppingham and across Rutland.</p><p>We Clear It. We Clean It. We Take It Away.</p></div>
+<div><strong>Services</strong><?php foreach (['Waste Removal','House & Property Clearance','Garage Clearance','Garage Cleaning','Domestic Cleaning'] as $t) printf('<br><a href="%s">%s</a>', esc_url(home_url('/'.sanitize_title($t).'/')), esc_html($t)); ?></div>
+<div><strong>Pages</strong><?php foreach (['About Us','Areas We Cover','Blog','Contact Us','Privacy Policy','Cookies'] as $t) printf('<br><a href="%s">%s</a>', esc_url(home_url('/'.sanitize_title($t).'/')), esc_html($t)); ?></div>
+<div><strong>Contact</strong><?php do_action('ct_contact'); ?></div></div></footer><?php wp_footer(); ?></body></html>
